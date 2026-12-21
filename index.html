@@ -148,6 +148,7 @@ svg [data-mu]:hover{fill-opacity:1}
       <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#ffc83d"/><path d="M8 15l4 4 8-9" stroke="#2346d8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Learn Sum</div>
       <div class="chip" title="Day streak"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 0C9 5 15 7 15 12a7 7 0 01-14 0c0-3 2-5 3-6 0 2 1 3 2 3C6 6 7 3 8 0z" fill="#ff5a3c"/></svg><span id="hStreak">0</span></div>
       <div class="chip" title="Level"><span id="hLevel">Lv 1</span></div>
+      <button id="installApp" class="go" hidden>Install as app</button>
     </div>
     <nav id="nav"></nav>
   </div>
@@ -155,6 +156,9 @@ svg [data-mu]:hover{fill-opacity:1}
 <div id="hero" style="background:var(--blue);color:#fff"></div>
 <main><div class="wrap" id="app">Loading your quests…</div></main>
 <div id="modal"></div>
+<script>
+(async()=>{const d=window.claude&&await claude.use("desktop");if(d&&d.app){const i=new Image();i.onload=()=>{const c=document.createElement("canvas");c.width=c.height=512;c.getContext("2d").drawImage(i,0,0,512,512);d.app.dock.setIcon(c.toDataURL("image/png")).catch(console.error)};i.src="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a6bff"/><stop offset="1" stop-color="#1a2a8f"/></linearGradient></defs><rect x="48" y="48" width="416" height="416" rx="96" fill="url(#g)"/><path d="M340 182V146H158L268 256 158 366H340V330" fill="none" stroke="#fff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M382 92Q390 128 426 136Q390 144 382 180Q374 144 338 136Q374 128 382 92Z" fill="#ffc83d"/></svg>')}if(!d||!d.install)return;const b=document.getElementById("installApp");const show=async()=>{const s=await d.install.state();b.hidden=!(s==="available"||(s==="installed"&&d.install.open));b.textContent=s==="installed"?"Open app":"Install as app";b.onclick=async()=>{s==="installed"?await d.install.open():await d.install.request();show()}};show()})();
+</script>
 <script>
 {
 /* ======================= CONTENT (edit or add units here) ======================= */
