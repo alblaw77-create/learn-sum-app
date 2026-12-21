@@ -1,0 +1,17 @@
+# Anatomy image credits
+- 1002.jpg: "1002 Organization of Muscle Fiber", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1006.jpg: "1006 Sliding Filament Model of Muscle Contraction", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1007.jpg: "1007 Muscle Fibes (large)", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1009.jpg: "1009 Motor End Plate and Innervation", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1016.jpg: "1016 Muscle Metabolism", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1105.jpg: "1105 Anterior and Posterior Views of Muscles", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1112abs.jpg: "1112 Muscles of the Abdomen", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1120.jpg: "1120 Muscles that Move the Forearm", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 1122.jpg: "1122 Gluteal Muscles that Move the Femur", OpenStax College, CC BY 4.0, Wikimedia Commons
+- 2008.jpg: "2008 Internal Anatomy of the HeartN", OpenStax College, CC BY 3.0, Wikimedia Commons
+- 2018.jpg: "2018 Conduction System of Heart", OpenStax College, CC BY 3.0, Wikimedia Commons
+- 2301.jpg: "2301 Major Respiratory Organs", OpenStax College, CC BY 3.0, Wikimedia Commons
+- 603.jpg: "603 Anatomy of Long Bone", OpenStax College, CC BY 3.0, Wikimedia Commons
+- 906.jpg: "906 Cartiliginous Joints", OpenStax College, CC BY 3.0, Wikimedia Commons
+- 907.jpg: "907 Synovial Joints", OpenStax College, CC BY 3.0, Wikimedia Commons
+- planes.jpg: "Planes of Body", OpenStax College, CC BY 4.0, Wikimedia Commons
